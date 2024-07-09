@@ -18,7 +18,7 @@ This wiki refers to the following version of WilderNature: **1.0.0**
 
 |               | Role                                                           |
 |---------------|----------------------------------------------------------------|
-| **YOU**       | For downloading and playing Brewery                            |
+| **YOU**       | For downloading and playing WilderNature                       |
 | MissLilitu    | For constant support, guideline and art decisions              |
 | Ninidaj       | For supporting me and the whole Let's Do Series                |
 | awoolanche    | For being awoolanche                                           |
