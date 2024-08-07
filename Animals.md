@@ -46,9 +46,9 @@ Boars have the same loot table as pigs.
 ### Cassowary
 Oh no! These are nasty little beasts. They primarily inhabit savannas and are not only extremely loud and aggressive but also appear in larger groups and hunt players together.
 
-The biomes in which Cassowarys spawn can be changed in the `wildernature:spawns_cassowary` tag.
+The biomes in which Cassowaries spawn can be changed in the `wildernature:spawns_cassowary` tag.
 
-Sharp claws, high damage! They can even penetrate the strongest armor.
+Sharp claws, high damage! They can penetrate even the strongest armor.
 
 Upon death, they drop plenty of feathers and cassowary meat—not tasty.
 
@@ -103,7 +103,7 @@ What does he drop? Why would you want to kill him? He drops nothing.
 ### Minisheep
 OMG! Another fluffy creature! Perfectly suited for colder regions and can therefore be found in mountainous areas.
 
-The biomes in which Hedgehogs spawn can be changed in the `wildernature:spawns_minisheep` tag.
+The biomes in which Minisheep spawn can be changed in the `wildernature:spawns_minisheep` tag.
 
 It can be sheared for wool. Lots of wool. And upon death, it drops even more wool... and Mutton. Wow.
 
@@ -129,7 +129,7 @@ Can be tamed with rotten flesh and carried on the shoulders. Theoretically—I'v
 ### Pelican
 Ah, I remember these things from Beachparty! Can be found in Beach Biomes. 
 
-The biomes in which Owls spawn can be changed in the `wildernature:spawns_pelican` tag.
+The biomes in which Pelicans spawn can be changed in the `wildernature:spawns_pelican` tag.
 
 They've received some new animations since then and... wow! You used to kill these defenseless creatures just like that? Now they fight back, strike back, and even call their friends for help. They're probably still not a real threat to you.
 
@@ -197,7 +197,7 @@ When they spot their prey, they sneak up and initially deal more damage.
 ### Squirrel
 Oh, so cute. They love eating nuts, stealing saplings, and running around. That's it.
 
-The biomes in which Squirrel spawn can be changed in the `wildernature:spawns_squirrel` tag.
+The biomes in which Squirrels spawn can be changed in the `wildernature:spawns_squirrel` tag.
 
 <div align="center">
 <img src="https://github.com/satisfyu/WilderNature/blob/main/wiki/entity/squirrel.png?raw=true" alt="deer" width="400"/>
