@@ -26,8 +26,7 @@ They function exactly like sweet berry bushes and can mainly be found in plains 
 
 ***
 
-### 
-Collectibles
+### Collectibles
 Rewards for completed bounties.
 
 Usable as decoration. There are obviously more than just these!
