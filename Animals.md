@@ -10,7 +10,7 @@ Deer are quite shy and will run away in fear if they see or smell a player. From
 _**Note:** If you approach them carefully, they should be less skittish._
 
 <div align="center">
-<img src="https://github.com/user-attachments/assets/c1fcfba2-e0c0-4a6d-b4aa-b50544ee3c90" alt="deer" width="400"/>
+<img src="https://github.com/satisfyu/WilderNature/blob/main/wiki/entity/deer.png?raw=true" alt="deer" width="400"/>
 </div>
 
 ***
