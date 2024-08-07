@@ -18,3 +18,5 @@
   - [Bounty Board](Blocks#Bounty-Board)
   - [Hazelnut Bush](Blocks#Hazelnut-Bush)
   - [Collectibles](Blocks#Collectibles)
+### Items
+  - [Collectibles](Items#Collectibles)
