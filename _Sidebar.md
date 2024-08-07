@@ -20,3 +20,5 @@
   - [Collectibles](Blocks#Collectibles)
 ### Items
   - [Collectibles](Items#Collectibles)
+### Your own Bounties
+  - [Tutorial](Bounties#Tutorial)
