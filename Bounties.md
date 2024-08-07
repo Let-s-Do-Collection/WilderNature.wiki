@@ -6,7 +6,7 @@ Adding your own bounties is quite simple. I will briefly explain how to do it he
 
 First, you need a `target predicate`, which looks like this:
 
-{
+```{
   "condition": "minecraft:damage_source_properties",
   "predicate": {
     "direct_entity": {
@@ -17,6 +17,7 @@ First, you need a `target predicate`, which looks like this:
     }
   }
 }
+```
 
 **Components**
 
@@ -40,9 +41,9 @@ Alright! That was already the most complex step. Well done!
 
 Now let's create the corresponding contract.
 
-The Contract .json looks like this here:
+The Contract json should look like this here:
 
-{
+```{
   "type": "wildernature:tier1",
   "contractStack": {
     "Count": 1,
@@ -59,6 +60,7 @@ The Contract .json looks like this here:
   },
   "targetPredicate": "wildernature:boar"
 }
+```
 
 **Components**
 
