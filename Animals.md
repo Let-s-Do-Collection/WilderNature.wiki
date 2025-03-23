@@ -1,11 +1,13 @@
 ### Deer
-Deers now populate your forested areas and are an ideal source of food, usually spawning in smaller groups.
+Deers now populate your forested areas and are an ideal source of Food, usually spawning in smaller groups.
 
-The biomes in which Deer spawn can be changed in the `wildernature:spawns_deer` tag.
+The Biomes in which Deer spawn can be changed in the `wildernature:spawns_deer` tag.
 
-Upon death, deer usually drop 1-2 venison and occasionally some leather.
+Upon death, Deer usually drop 1-2 Venison and occasionally some Leather.
 
-Deer are quite shy and will run away in fear if they see or smell a player. From time to time, deer will sniff the air and seek cover if they detect a player, villager, or illager nearby. 
+Deer are quite shy and will run away in fear if they see or smell a Player. From time to time, Deer will sniff the air and seek cover if they detect a Player, Villager, or Illager nearby. 
+
+While Deer cannot be tamed, they can be bred using `minecraft:grass`.
 
 _**Note:** If you approach them carefully, they should be less skittish._
 
@@ -20,7 +22,9 @@ Bison spawn in larger groups in savanna biomes. They do not like players and wil
 
 The biomes in which Bisons spawn can be changed in the `wildernature:spawns_bison` tag.
 
-Upon death, bison usually drop 2-3 bison meat and occasionally a lot of leather.
+Upon death, Bison usually drop 2-3 bison meat and occasionally a lot of leather.
+
+Bison are generally neutral but not friendly towards players. Therefore, they cannot be tamed or bred.
 
 <div align="center">
 <img src="https://github.com/satisfyu/WilderNature/blob/main/wiki/entity/bison.png?raw=true" alt="deer" width="400"/>
@@ -35,7 +39,7 @@ The biomes in which Boars spawn can be changed in the `wildernature:spawns_boar`
 
 From time to time, they roam around, search the ground, and can find various items: roots, coarse dirt, or even truffles!
 
-Boars have the same loot table as pigs.
+Boar have the same loot table and breeding properties as pigs.
 
 <div align="center">
 <img src="https://github.com/satisfyu/WilderNature/blob/main/wiki/entity/boar.png?raw=true" alt="deer" width="400"/>
@@ -50,7 +54,9 @@ The biomes in which Cassowaries spawn can be changed in the `wildernature:spawns
 
 Sharp claws, high damage! They can penetrate even the strongest armor.
 
-Upon death, they drop plenty of feathers and cassowary meat—not tasty.
+Upon death, they drop a generous amount of feathers and cassowary meat — which isn't exactly tasty.
+
+Cassowaries are not friendly. Therefore, they cannot be tamed or bred.
 
 <div align="center">
 <img src="https://github.com/satisfyu/WilderNature/blob/main/wiki/entity/cassowary.png?raw=true" alt="deer" width="400"/>
@@ -59,11 +65,13 @@ Upon death, they drop plenty of feathers and cassowary meat—not tasty.
 ***
 
 ### Flamingo
-What a bird! Finally, I can make enough arrows... um, yes.
+What a bird!
 
-The biomes in which Flamingos spawn can be changed in the `wildernature:spawns_flamingo` tag.
+The Biomes in which Flamingos spawn can be changed in the `wildernature:spawns_flamingo` tag.
 
-Flamingos populate beach biomes. They don't do much, but they drop feathers, lots of feathers, and are very colorful.
+Flamingos populate Beach Biomes, not doing much besides dropping Feathers — _a lot_ of Feathers.
+
+While they cannot be tamed, they can be bred using items tagged as `minecraft:fishes`.
 
 <div align="center">
 <img src="https://github.com/satisfyu/WilderNature/blob/main/wiki/entity/flamingo.png?raw=true" alt="deer" width="400"/>
@@ -72,11 +80,13 @@ Flamingos populate beach biomes. They don't do much, but they drop feathers, lot
 ***
 
 ### Dog
-Oh my God! Is that a real dog? Yes! Dogs can be found either in villages or plains biomes—usually alone, rarely in pairs.
+Oh my God! Is that a real dog? Yes! Dogs can be found either in Villages or Plains Viomes - usually alone, rarely in pairs.
 
-Dogs are neutral and do not disturb or harass anyone. Not even zombies or skeletons... although, if they see a cat, a wild chase begins!
+Dogs are neutral and do not disturb or harass anyone. Not even Zombies or Skeletons... although, if they see a Cat, a wild chase begins!
 
-Upon death, dogs drop bones. You monster!
+Upon death, Dogs drop Bones. You Monster!
+
+Dogs have the same loot table and breeding properties as Wolfs.
 
 <div align="center">
 <img src="https://github.com/satisfyu/WilderNature/blob/main/wiki/entity/dog.png?raw=true" alt="deer" width="400"/>
@@ -87,12 +97,13 @@ Upon death, dogs drop bones. You monster!
 ### Hedgehog
 Look how cute he is!
 
-He can be found in forests. Please don't feed him milk. Unfortunately, he has poor eyesight and occasionally runs into blocks or other obstacles.
+He can be found in Forests. Please don't feed him Milk. Unfortunately, he has poor eyesight and occasionally runs into Blocks or other Obstacles.
 
-The biomes in which Hedgehogs spawn can be changed in the `wildernature:spawns_hedgehog` tag.
-
+The Biomes in which Hedgehogs spawn can be changed in the `wildernature:spawns_hedgehog` tag.
 
 What does he drop? Why would you want to kill him? He drops nothing.
+
+Hedgehogs cannot be tamed and can only be bred using `minecraft:rotten_flesh`.
 
 <div align="center">
 <img src="https://github.com/satisfyu/WilderNature/blob/main/wiki/entity/hedgehog.png?raw=true" alt="deer" width="400"/>
@@ -101,11 +112,14 @@ What does he drop? Why would you want to kill him? He drops nothing.
 ***
 
 ### Minisheep
-OMG! Another fluffy creature! Perfectly suited for colder regions and can therefore be found in mountainous areas.
+OMG! Another fluffy Creature! Perfectly suited for colder regions and can therefore be found in mountainous areas.
 
-The biomes in which Minisheep spawn can be changed in the `wildernature:spawns_minisheep` tag.
+The Biomes in which Minisheep spawn can be changed in the `wildernature:spawns_minisheep` tag.
 
-It can be sheared for wool. Lots of wool. And upon death, it drops even more wool... and Mutton. Wow.
+It can be sheared for Wool. Lots of Wool. And upon death, it drops even more Wool and Mutton.
+
+Minisheep have the same loot table and breeding properties as Sheeps.
+
 
 <div align="center">
 <img src="https://github.com/satisfyu/WilderNature/blob/main/wiki/entity/minisheep.png?raw=true" alt="deer" width="400"/>
@@ -114,11 +128,11 @@ It can be sheared for wool. Lots of wool. And upon death, it drops even more woo
 ***
 
 ### Owl
-Hunter of the night. Preferably found in forests. Sleeps during the day, hunts at night.
+Hunter of the Night. Preferably found in Forests. Sleeps during the day, hunts at night.
 
-The biomes in which Owls spawn can be changed in the `wildernature:spawns_owl` tag.
+The Biomes in which Owls spawn can be changed in the `wildernature:spawns_owl` tag.
 
-Can be tamed with rotten flesh and carried on the shoulders. Theoretically—I've honestly never tested it. Owls target most other critters and fight them - you can change the targets by altering the `wildernature:owl_targets` tag.
+Can be tamed with `minecraft:rotten_flesh` and carried on the shoulders. Theoretically - I've honestly never tested it. Owls target most other critters and fight them - you can change the targets by altering the `wildernature:owl_targets` tag.
 
 <div align="center">
 <img src="https://github.com/satisfyu/WilderNature/blob/main/wiki/entity/owl.png?raw=true" alt="deer" width="400"/>
@@ -129,11 +143,16 @@ Can be tamed with rotten flesh and carried on the shoulders. Theoretically—I'v
 ### Pelican
 Ah, I remember these things from Beachparty! Can be found in Beach Biomes. 
 
-The biomes in which Pelicans spawn can be changed in the `wildernature:spawns_pelican` tag.
+The Biomes in which Pelicans spawn can be changed in the `wildernature:spawns_pelican` tag.
 
-They've received some new animations since then and... wow! You used to kill these defenseless creatures just like that? Now they fight back, strike back, and even call their friends for help. They're probably still not a real threat to you.
+They've received some new Animations since then! 
 
-Upon death, they drop feathers and pelican meat.
+You used to kill these defenseless creatures just like that? Now they fight back, strike back, and even call their friends for help. But they're probably still not a real threat to you.
+
+Upon death, they drop feathers and Pelican Meat.
+
+While they cannot be tamed, they can be bred using items tagged as `minecraft:fishes`.
+
 <div align="center">
 <img src="https://github.com/satisfyu/WilderNature/blob/main/wiki/entity/pelican.png?raw=true" alt="deer" width="400"/>
 </div>
@@ -147,6 +166,8 @@ The biomes in which Turkeys spawn can be changed in the `wildernature:spawns_tur
 
 Upon death, they drop feathers and turkey meat.
 
+Turkeys have the same loot table and breeding properties as Chickens.
+
 <div align="center">
 <img src="https://github.com/satisfyu/WilderNature/blob/main/wiki/entity/turkey.png?raw=true" alt="deer" width="400"/>
 </div>
@@ -154,11 +175,11 @@ Upon death, they drop feathers and turkey meat.
 ***
 
 ### Penguin
-A real pirate. Why? More on that later. Found in icy biomes.
+A real pirate. Why? More on that later. Found in Icy Biomes.
 
-The biomes in which Penguins spawn can be changed in the `wildernature:spawns_penguin` tag.
+The Biomes in which Penguins spawn can be changed in the `wildernature:spawns_penguin` tag.
 
-By the way, I didn't vote for the penguin back then. Nevertheless, here he is. Penguins love boats, especially yours. If they see a boat nearby, they'll hop in and take off. However, their driving skills aren't the best. What else do they do? They increase the speed of the boat they're in (even if you're driving) by 10% and are otherwise just decorative.
+By the way, I didn't vote for the penguin back then. Nevertheless, here he is. Penguins love Boats, especially yours. If they see a Boat nearby, they'll hop in and take off. However, their driving skills aren't the best. What else do they do? They increase the speed of the Boat they're in (even if you're driving) by 10% and are otherwise just decorative.
 
 <div align="center">
 <img src="https://github.com/satisfyu/WilderNature/blob/main/wiki/entity/penguin.png?raw=true" alt="deer" width="400"/>
@@ -171,9 +192,18 @@ Raccoons can be found just about everywhere.
 
 The biomes in which Raccoons spawn can be changed in the `wildernature:spawns_raccoon` tag.
 
-They like to sneak into villages and roam around. Raccoons can open doors. No, they cannot be tamed.
+They like to sneak into villages and roam around. Raccoons can open doors. 
 
 Upon death, they have a chance to drop a loot bag containing food or other items.
+
+Raccoons cannot be tamed, but they can be bred using one of the following items:  
+- `minecraft:apple`  
+- `minecraft:beetroot`  
+- `minecraft:sweet_berries`  
+- `minecraft:potato`  
+- `minecraft:cooked_cod`  
+- `minecraft:cooked_salmon`  
+- `minecraft:carrot`
 
 <div align="center">
 <img src="https://github.com/satisfyu/WilderNature/blob/main/wiki/entity/raccoon.png?raw=true" alt="deer" width="400"/>
@@ -182,11 +212,13 @@ Upon death, they have a chance to drop a loot bag containing food or other items
 ***
 
 ### Red Wolf
-Improved wolves. They still do almost the same things—just with more animations.
+Improved wolves. They still do almost the same things - just with more animations.
 
-The biomes in which Red Wolfs spawn can be changed in the `wildernature:spawns_red_wolf` tag.
+The Biomes in which Red Wolfs spawn can be changed in the `wildernature:spawns_red_wolf` tag.
 
 When they spot their prey, they sneak up and initially deal more damage.
+
+Red Wolfs have the same loot table and breeding properties as Wolfs.
 
 <div align="center">
 <img src="https://github.com/satisfyu/WilderNature/blob/main/wiki/entity/red_wolf.png?raw=true" alt="deer" width="400"/>
@@ -195,9 +227,11 @@ When they spot their prey, they sneak up and initially deal more damage.
 ***
 
 ### Squirrel
-Oh, so cute. They love eating nuts, stealing saplings, and running around. That's it.
+Oh, so cute! They love eating Hazelnuts, stealing Saplings, and running around. 
 
-The biomes in which Squirrels spawn can be changed in the `wildernature:spawns_squirrel` tag.
+The Biomes in which Squirrels spawn can be changed in the `wildernature:spawns_squirrel` tag.
+
+Squirrels cannot be permanently tamed. To temporarily tame them, give them any item from the `wildernature:squirrel_holdable` tag. To breed them, use `wildernature:hazelnut`.
 
 <div align="center">
 <img src="https://github.com/satisfyu/WilderNature/blob/main/wiki/entity/squirrel.png?raw=true" alt="deer" width="400"/>
