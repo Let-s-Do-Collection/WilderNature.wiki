@@ -80,7 +80,7 @@ While they cannot be tamed, they can be bred using items tagged as `minecraft:fi
 ***
 
 ### Dog
-Oh my God! Is that a real dog? Yes! Dogs can be found either in Villages or Plains Viomes - usually alone, rarely in pairs.
+Oh my God! Is that a real dog? Yes! Dogs can be found either in Villages or Plains Biomes - usually alone, rarely in pairs.
 
 Dogs are neutral and do not disturb or harass anyone. Not even Zombies or Skeletons... although, if they see a Cat, a wild chase begins!
 
